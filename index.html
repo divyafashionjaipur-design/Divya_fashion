@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Divya Fashion — Tradition Meets Luxury. Discover designer sarees, Gota Patti, Bandhej, suits and more.">
+<title>Divya Fashion | Tradition Meets Luxury</title>
+<style>
+:root{--wine:#4a1728;--wine2:#6a263d;--gold:#c9a66b;--cream:#fbf7f0;--ink:#292321;--muted:#746b65}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--cream)}
+.top{background:var(--wine);color:#f8e8ca;text-align:center;padding:9px 12px;font:12px Arial,sans-serif;letter-spacing:1.5px}
+header{display:flex;align-items:center;justify-content:space-between;padding:20px 6%;background:#fffdf9;border-bottom:1px solid #eee4d7;gap:20px}
+.logo{font-size:27px;letter-spacing:3px;color:var(--wine);font-weight:bold}.tag{font:11px Arial,sans-serif;letter-spacing:2px;color:var(--gold);margin-top:4px}
+nav{display:flex;gap:22px;flex-wrap:wrap}nav a{color:var(--ink);text-decoration:none;font:12px Arial,sans-serif;letter-spacing:1px}
+.hero{min-height:480px;display:flex;align-items:center;padding:65px 8%;background:linear-gradient(90deg,rgba(39,13,23,.82),rgba(39,13,23,.2)),url('https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1800&q=85') center/cover;color:white}
+.hero-inner{max-width:540px}.eyebrow{font:12px Arial,sans-serif;letter-spacing:3px;color:#e6c994}.hero h1{font-size:clamp(42px,6vw,72px);line-height:1.02;margin:16px 0}.hero p{font:16px/1.7 Arial,sans-serif;color:#f4e9df;max-width:440px}
+.btn{display:inline-block;background:var(--gold);color:#32151e;text-decoration:none;padding:14px 24px;margin-top:14px;font:12px Arial,sans-serif;letter-spacing:1.4px;font-weight:bold;border:0;cursor:pointer}
+.section{padding:62px 6%;max-width:1400px;margin:auto}.section-head{text-align:center;margin-bottom:32px}.section-head small{font:11px Arial,sans-serif;color:var(--gold);letter-spacing:3px}.section-head h2{font-size:36px;color:var(--wine);font-weight:normal;margin:10px 0}
+.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.cat{min-height:170px;background:linear-gradient(145deg,#6a263d,#35131f);color:#f8e8ca;display:flex;align-items:end;padding:20px;text-decoration:none;position:relative;overflow:hidden}.cat:after{content:"✦";position:absolute;right:18px;top:10px;font-size:46px;color:#c9a66b55}.cat span{font-size:20px;position:relative;z-index:1}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}.product{background:#fff;border:1px solid #eee5da}.photo{height:265px;background:linear-gradient(135deg,#ead9cf,#b98b7c);display:flex;align-items:center;justify-content:center;color:#6a263d;text-align:center;padding:20px;font:12px Arial,sans-serif;letter-spacing:1px}.product-info{padding:16px}.product h3{font-size:17px;font-weight:normal;margin:0 0 8px}.product p{font:12px/1.5 Arial,sans-serif;color:var(--muted);margin:0 0 12px}.order{display:inline-block;color:var(--wine);font:11px Arial,sans-serif;font-weight:bold;letter-spacing:1px;text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:4px}
+.story{background:#f0e6da;padding:55px 8%;text-align:center}.story h2{font-size:34px;color:var(--wine);font-weight:normal}.story p{max-width:720px;margin:0 auto;color:#62534d;font:15px/1.8 Arial,sans-serif}
+footer{background:var(--wine);color:#f7e8d1;padding:40px 7%;display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}footer p{font:12px/1.8 Arial,sans-serif;color:#e3d0c1}footer a{color:#f4d9a8}
+.wa{position:fixed;right:20px;bottom:20px;background:#208b55;color:white;border-radius:30px;padding:14px 18px;text-decoration:none;font:13px Arial,sans-serif;box-shadow:0 4px 18px #0003;z-index:9}
+@media(max-width:850px){header{align-items:flex-start;flex-direction:column}.categories,.products{grid-template-columns:repeat(2,1fr)}.hero{min-height:430px}.photo{height:220px}}
+@media(max-width:480px){.categories,.products{grid-template-columns:1fr 1fr;gap:10px}.cat{min-height:130px;padding:13px}.cat span{font-size:16px}.photo{height:180px}.section{padding:44px 4%}.logo{font-size:23px}nav{gap:14px}}
+</style>
+</head>
+<body>
+<div class="top">A CELEBRATION OF INDIAN CRAFTSMANSHIP</div>
+<header>
+ <div><div class="logo">DIVYA FASHION</div><div class="tag">TRADITION MEETS LUXURY</div></div>
+ <nav><a href="#home">HOME</a><a href="#collections">COLLECTIONS</a><a href="#products">SHOP</a><a href="#about">OUR STORY</a><a href="#contact">CONTACT</a></nav>
+</header>
+<main>
+<section class="hero" id="home"><div class="hero-inner"><div class="eyebrow">TIMELESS ETHNIC ELEGANCE</div><h1>Wear the Art<br>of Tradition.</h1><p>Discover thoughtfully selected sarees and ethnic wear, where timeless Indian craftsmanship meets contemporary elegance.</p><a class="btn" href="#products">EXPLORE COLLECTION</a></div></section>
+<section class="section" id="collections"><div class="section-head"><small>CURATED FOR YOU</small><h2>Our Collections</h2></div>
+<div class="categories">
+<a class="cat" href="#products"><span>Designer Sarees</span></a><a class="cat" href="#products"><span>Gota Patti Sarees</span></a><a class="cat" href="#products"><span>Bandhej Sarees</span></a><a class="cat" href="#products"><span>Designer Suits</span></a><a class="cat" href="#products"><span>Lehenga Choli</span></a><a class="cat" href="#products"><span>Rajputi Poshak</span></a><a class="cat" href="#products"><span>Cotton Sarees</span></a><a class="cat" href="#products"><span>Silk Sarees</span></a>
+</div></section>
+<section class="section" id="products"><div class="section-head"><small>THE DIVYA EDIT</small><h2>Featured Collection</h2></div>
+<div class="products">
+<div class="product"><div class="photo">ADD YOUR PRODUCT PHOTO</div><div class="product-info"><h3>Designer Saree</h3><p>Elegant details for your special moments.</p><a class="order" href="#" onclick="order('Designer Saree');return false">ENQUIRE ON WHATSAPP →</a></div></div>
+<div class="product"><div class="photo">ADD YOUR PRODUCT PHOTO</div><div class="product-info"><h3>Gota Patti Saree</h3><p>Traditional handwork with a festive finish.</p><a class="order" href="#" onclick="order('Gota Patti Saree');return false">ENQUIRE ON WHATSAPP →</a></div></div>
+<div class="product"><div class="photo">ADD YOUR PRODUCT PHOTO</div><div class="product-info"><h3>Bandhej Saree</h3><p>A timeless expression of Indian heritage.</p><a class="order" href="#" onclick="order('Bandhej Saree');return false">ENQUIRE ON WHATSAPP →</a></div></div>
+<div class="product"><div class="photo">ADD YOUR PRODUCT PHOTO</div><div class="product-info"><h3>Designer Suit</h3><p>Graceful styles for everyday and occasion wear.</p><a class="order" href="#" onclick="order('Designer Suit');return false">ENQUIRE ON WHATSAPP →</a></div></div>
+</div></section>
+<section class="story" id="about"><h2>Tradition Meets Luxury</h2><p>At Divya Fashion, we celebrate the beauty of Indian ethnic wear. From intricate Gota Patti details to the charm of Bandhej and the richness of silk, our collections bring heritage-inspired style into the modern wardrobe.</p></section>
+</main>
+<footer id="contact"><div><div class="logo" style="color:#e6c994">DIVYA FASHION</div><p>Tradition Meets Luxury<br>Indian Ethnic Wear</p></div><div><b>CONTACT & ORDERS</b><p>WhatsApp: Add your business number<br>Email: Add your business email<br>Instagram: Add your Instagram handle</p></div><div><b>SHOP</b><p><a href="#collections">All Collections</a><br><a href="#products">Featured Products</a></p></div></footer>
+<a class="wa" href="#" onclick="order('General enquiry');return false">WhatsApp Us</a>
+<script>
+/* IMPORTANT: Replace 91XXXXXXXXXX with your WhatsApp number including country code. */
+const WHATSAPP_NUMBER = "91XXXXXXXXXX";
+function order(item){
+ if(WHATSAPP_NUMBER.includes("X")){alert("Please add your WhatsApp number in index.html first.");return;}
+ const msg=encodeURIComponent("Hello Divya Fashion, I am interested in: "+item+". Please share details.");
+ window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+msg,"_blank");
+}
+</script>
+</body>
+</html>
